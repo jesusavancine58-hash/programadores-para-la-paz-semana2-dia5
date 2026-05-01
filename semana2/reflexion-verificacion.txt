@@ -1,8 +1,8 @@
 Reflexión de verificación responsable
 
-Nombre del estudiante:
-Fecha:
-Nombre de la rama:
+Nombre del estudiante: Jesus avancine
+Fecha:27 de abril del 2026
+Nombre de la rama:jesu_alejandro_avancine_puello
 
 Escribe una reflexión de 8 a 10 líneas respondiendo las siguientes preguntas:
 
@@ -12,3 +12,12 @@ Escribe una reflexión de 8 a 10 líneas respondiendo las siguientes preguntas:
 4. ¿Qué relación tiene el formulario “Participa” con la participación ciudadana?
 
 Respuesta:
+En un mundo saturado de información, no se debe compartir datos
+ sin verificar porque esto propaga desinformación, 
+ genera pánico innecesario y erosiona la confianza social, 
+ como vimos en Noticias falsas durante pandemias que causaron caos real. 
+ La verificación responsable protege a la comunidad al filtrar mentiras,
+ fomenta decisiones informadas y fortalece la cohesión, evitando divisiones que podrían llevar a conflictos o daños colectivos.
+La accesibilidad, por su parte, es una forma de inclusión digital porque elimina barreras para personas con discapacidades,
+ garantizando que todos —ciegos, sordos o con movilidad reducida— accedan a herramientas online, 
+democratizando el conocimiento y la participación.
